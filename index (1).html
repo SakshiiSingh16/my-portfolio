@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sakshi Kumari | Portfolio</title>
+  <meta name="description" content="Portfolio of Sakshi Kumari, Computer Science & Engineering student and Smart India Hackathon 2025 Grand Finale participant.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#top"><span class="logo-dot"></span>Sakshi Kumari</a>
+      <nav id="nav" aria-label="Sections"></nav>
+      <button class="tt" id="tt" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap" id="top">
+      <div class="hero">
+        <p class="status"><i class="lamp"></i><span id="status"></span></p>
+        <h1 id="name"></h1>
+        <p class="lead" id="tag"></p>
+        <div class="cta">
+          <a class="btn fill" href="#projects">See projects</a>
+          <a class="btn" id="cv" href="#" target="_blank" rel="noopener" hidden>Open resume (PDF)</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+
+      <figure class="track">
+        <div class="stage"><canvas id="rail" role="img" aria-label="Animated railway track where two trains slow down and stop before colliding"></canvas></div>
+        <figcaption>Live simulation: two trains approach, the system detects the shrinking gap and brakes both. It is the idea behind my SIH 2025 project.</figcaption>
+      </figure>
+    </div>
+
+    <section id="about"><div class="wrap sec"><h2 data-n="01">About</h2><div class="body">
+      <p class="about" id="about-t"></p>
+      <dl class="facts" id="facts"></dl>
+    </div></div></section>
+
+    <section id="projects"><div class="wrap sec"><h2 data-n="02">Projects</h2><div class="body">
+      <p class="sub">Hackathon and academic builds. Open any row to see the details and the stack.</p>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="plist" id="plist"></div>
+    </div></div></section>
+
+    <section id="toolkit"><div class="wrap sec"><h2 data-n="03">Toolkit</h2><div class="body" id="sk"></div></div></section>
+
+    <section id="certs"><div class="wrap sec"><h2 data-n="04">Certifications</h2><div class="body" id="certs-list"></div></div></section>
+
+    <section id="education"><div class="wrap sec"><h2 data-n="05">Education</h2><div class="body" id="ed"></div></div></section>
+
+    <section id="contact"><div class="wrap sec"><h2 data-n="06">Contact</h2><div class="body">
+      <p class="sub">Looking for an entry-level software development opportunity. Write to me or find me on the links below.</p>
+      <p class="mail" id="mail"></p>
+      <div class="row">
+        <button class="btn fill" id="copy" type="button">Copy email address</button>
+        <span class="row" id="links" style="margin:0"></span>
+      </div>
+      <p class="note" id="note" role="status"></p>
+      <p class="addr" id="addr"></p>
+    </div></div></section>
+  </main>
+
+  <footer><div class="wrap"><span id="ft"></span><a href="#top">Back to top</a></div></footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
